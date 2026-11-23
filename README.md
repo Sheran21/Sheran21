@@ -13,23 +13,27 @@ Building and scaling modern software, from polished web apps to robust backend s
 
 ## 💫 About Me
 
-I'm a Software Engineering undergraduate who loves turning ideas into clean, fast, and reliable software. My work spans the full stack: responsive, user-friendly front ends with **React, Next.js and TypeScript**, and dependable back ends with **Java, Node.js, Express, FastAPI and PHP**.
+I'm a Software Engineering undergraduate who loves turning ideas into clean, fast, and reliable software. My work spans the full stack: responsive, user-friendly front ends with **React, Next.js, Angular, TypeScript and Tailwind CSS**, and dependable back ends with **Java (Spring Boot), Node.js, Express, FastAPI and PHP**.
 
-I care about more than getting features shipped. I focus on writing maintainable code, designing systems that **scale**, and improving performance and reliability as products grow. I keep learning by building real-world projects and collaborating with other developers.
+I care about more than getting features shipped. I focus on writing maintainable code, designing systems that **scale**, and improving performance and reliability as products grow. I'm also drawn to **cloud and DevOps** practices and to building **AI-powered applications**. I keep learning by building real-world projects and collaborating with other developers.
 
 ## 🚀 What I'm Up To
 
-- 🔭 Building full-stack applications and scalable software systems with React, Next.js, TypeScript and Java
-- 🧱 Working on architecture, APIs, databases and cloud deployment
+- 🔭 Building full-stack applications and scalable software systems with React, Next.js, TypeScript, Java and Spring Boot
+- 🏗️ Studying **system design and scalability**: architecture, APIs, databases and performance
+- ☁️ Growing my **cloud and DevOps** skills with AWS, Docker and automated deployments
+- 🤖 Experimenting with **AI and LLM-powered applications**
 - 🧪 Writing tests (Jest, Vitest) to keep codebases stable as they grow
 - 🌱 Exploring new tools, patterns and best practices in software engineering
 
 ## 🤝 Looking to Collaborate On
 
-- Open-source projects
-- Modern web applications
-- Scalable backend and full-stack software
-- Innovative software engineering projects
+- 🌍 Open-source projects and contributions
+- 💻 Modern web applications
+- ⚙️ Scalable backend and full-stack software
+- ☁️ Cloud and DevOps tooling
+- 🤖 AI / LLM-powered apps
+- 💡 Innovative software engineering projects
 
 ---
 
@@ -59,9 +63,12 @@ I care about more than getting features shipped. I focus on writing maintainable
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Backend & APIs**
 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -70,10 +77,12 @@ I care about more than getting features shipped. I focus on writing maintainable
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Cloud & Deployment**
+**Cloud & DevOps**
 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 
 **Testing, Tools & Workflow**
